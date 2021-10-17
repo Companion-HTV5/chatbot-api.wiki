@@ -1,0 +1,1 @@
+`GET https://companion-api-htv5.herokuapp.com/api/v1/<TOKEN>}` get the response of the chatbot body={message}
